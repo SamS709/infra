@@ -1,0 +1,11 @@
+services:
+  myapp:
+    build: .
+    expose:
+      - "3000"
+    networks:
+      - shared
+
+networks:            # <-- top level, NOT inside services
+  shared:
+    external: true
